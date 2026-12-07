@@ -2,8 +2,8 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,55:123B4A,100:0E7490&height=230&section=header&text=Amine%20El%20Jbary&fontSize=44&fontColor=E6F6FF&animation=fadeIn&fontAlignY=36&desc=Computer%20Systems%20Engineer%20%7C%20AI%20%26%20Big%20Data&descAlignY=60&descSize=16"
-    alt="Animated midnight-blue banner for Amine El Jbary"
+    src="./assets/profile-header.svg"
+    alt="Amine El Jbary — Bac+5 Computer Systems Engineer, Artificial Intelligence and Big Data"
     width="100%"
   />
 </div>
