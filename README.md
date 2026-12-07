@@ -2,7 +2,7 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,55:123B4A,100:0E7490&height=230&section=header&text=Amine%20El%20Jbary&fontSize=44&fontColor=E6F6FF&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Building%20in%20public&descAlignY=60&descSize=16"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,55:123B4A,100:0E7490&height=230&section=header&text=Amine%20El%20Jbary&fontSize=44&fontColor=E6F6FF&animation=fadeIn&fontAlignY=36&desc=Artificial%20Intelligence%20%26%20Big%20Data&descAlignY=60&descSize=16"
     alt="Animated midnight-blue banner for Amine El Jbary"
     width="100%"
   />
@@ -12,21 +12,55 @@
   <a href="https://github.com/coboy-403">
     <img src="https://img.shields.io/badge/GitHub-coboy--403-123B4A?style=for-the-badge&logo=github&logoColor=E6F6FF" alt="GitHub profile: coboy-403" />
   </a>
+  <a href="https://www.linkedin.com/in/el-jbary-amine-4b1432282/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
+  </a>
 </div>
 
 <br />
 
 ## About
 
-I’m Amine El Jbary. This is where I’ll share my software projects and the tools behind them as my public portfolio grows.
+I’m Amine El Jbary, a Digital Infrastructure graduate from ISTA NTIC in Béni Mellal. My technical foundation includes programming, databases, Linux systems, and enterprise networking. My chosen specialization is **Artificial Intelligence & Big Data**.
 
-## Toolkit
+## AI & Big Data Focus
 
-I’ll add technologies here when they’re reflected in public project code.
+The specialization curriculum covers:
+
+- Machine learning and artificial intelligence
+- Data mining and Big Data analytics
+- Data warehousing and ETL tools
+- Image and speech processing
+
+These are areas of academic focus, not claims of professional experience.
+
+## Technical Skills
+
+**Programming**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-2563EB?style=flat-square&logoColor=white)
+
+**Databases**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+
+**Systems & Infrastructure**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827)
+![Windows](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white)
+
+Virtualization: **VMware ESXi**, **Proxmox**, **Hyper-V**, **VirtualBox**  
+Networking: **TCP/IP**, routing and switching, enterprise LANs
 
 ## Featured Work
 
-> No public projects are published here yet. This section will feature work as it becomes available.
+No public project repositories are available yet. I’ll feature projects here as I publish them.
 
 ---
 
@@ -73,7 +107,5 @@ I’ll add technologies here when they’re reflected in public project code.
 ---
 
 <div align="center">
-  <a href="https://github.com/coboy-403">Find me on GitHub</a>
-  <br /><br />
-  <sub>Thanks for stopping by. More soon.</sub>
+  <sub>Thanks for stopping by.</sub>
 </div>
