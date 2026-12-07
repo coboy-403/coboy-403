@@ -12,7 +12,7 @@
   <a href="https://github.com/coboy-403">
     <img src="https://img.shields.io/badge/GitHub-coboy--403-123B4A?style=for-the-badge&logo=github&logoColor=E6F6FF" alt="GitHub profile: coboy-403" />
   </a>
-  <a href="https://www.linkedin.com/in/el-jbary-amine-4b1432282/">
+  <a href="https://www.linkedin.com/in/amine-el-jbary-4b1432282/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
   </a>
 </div>
