@@ -2,7 +2,7 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,55:123B4A,100:0E7490&height=230&section=header&text=Amine%20El%20Jbary&fontSize=44&fontColor=E6F6FF&animation=fadeIn&fontAlignY=36&desc=Artificial%20Intelligence%20%26%20Big%20Data&descAlignY=60&descSize=16"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,55:123B4A,100:0E7490&height=230&section=header&text=Amine%20El%20Jbary&fontSize=44&fontColor=E6F6FF&animation=fadeIn&fontAlignY=36&desc=Computer%20Systems%20Engineer%20%7C%20AI%20%26%20Big%20Data&descAlignY=60&descSize=16"
     alt="Animated midnight-blue banner for Amine El Jbary"
     width="100%"
   />
@@ -21,11 +21,11 @@
 
 ## About
 
-I’m Amine El Jbary, a Digital Infrastructure graduate from ISTA NTIC in Béni Mellal. My technical foundation includes programming, databases, Linux systems, and enterprise networking. My chosen specialization is **Artificial Intelligence & Big Data**.
+I’m Amine El Jbary, a **Bac+5 Computer Systems Engineer** specializing in **Artificial Intelligence & Big Data**. My foundation includes a Diploma in Digital Infrastructure from ISTA NTIC in Béni Mellal, with skills in programming, databases, Linux systems, and enterprise networking.
 
 ## AI & Big Data Focus
 
-The specialization curriculum covers:
+My specialization covers:
 
 - Machine learning and artificial intelligence
 - Data mining and Big Data analytics
