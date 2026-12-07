@@ -34,7 +34,7 @@ I’ll add technologies here when they’re reflected in public project code.
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=coboy-403&show_icons=true&hide_border=true&bg_color=080D18&title_color=67E8F9&text_color=C8D5E2&icon_color=22D3EE&ring_color=22D3EE"
+    src="https://github-stats-extended.vercel.app/api?username=coboy-403&show_icons=true&hide_border=true&bg_color=080D18&title_color=67E8F9&text_color=C8D5E2&icon_color=22D3EE&ring_color=22D3EE"
     alt="Live public GitHub statistics for coboy-403"
     width="100%"
   />
@@ -44,7 +44,7 @@ I’ll add technologies here when they’re reflected in public project code.
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=coboy-403&layout=compact&hide_border=true&bg_color=080D18&title_color=67E8F9&text_color=C8D5E2&exclude_repo=coboy-403"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=coboy-403&layout=compact&hide_border=true&bg_color=080D18&title_color=67E8F9&text_color=C8D5E2&exclude_repo=coboy-403"
     alt="Most used languages across public project repositories for coboy-403"
     width="100%"
   />
@@ -60,12 +60,12 @@ I’ll add technologies here when they’re reflected in public project code.
   />
 </div>
 
-## Activity
+## Contribution Activity
 
 <div align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=coboy-403&bg_color=080D18&color=C8D5E2&line=22D3EE&point=67E8F9&area=true&hide_border=true"
-    alt="Live GitHub activity graph for coboy-403"
+    src="https://ghchart.rshah.org/22D3EE/coboy-403"
+    alt="Live GitHub contribution heatmap for coboy-403"
     width="100%"
   />
 </div>
