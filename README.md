@@ -74,14 +74,15 @@ No public project repositories are available yet. I’ll feature projects here a
   />
 </div>
 
-## Most Used Languages
+## Programming Languages
 
 <div align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=coboy-403&layout=compact&hide_border=true&bg_color=080D18&title_color=67E8F9&text_color=C8D5E2&exclude_repo=coboy-403"
-    alt="Most used languages across public project repositories for coboy-403"
-    width="100%"
-  />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/SQL-2563EB?style=flat-square&logoColor=white" alt="SQL" />
 </div>
 
 ## Contribution Streak
