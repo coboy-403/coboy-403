@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Amine El Jbary — Computer Systems Engineer</title>
+  <desc id="desc">Bac plus five Computer Systems Engineer, specializing in Artificial Intelligence and Big Data.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset=".58" stop-color="#10283a"/>
+      <stop offset="1" stop-color="#0b3a49"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#a5f3fc" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <style>
+      @keyframes breathe { 0%,100% { opacity:.42; transform:scale(.96) } 50% { opacity:.9; transform:scale(1.04) } }
+      .pulse { transform-origin: 1010px 146px; animation: breathe 4.8s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .pulse { animation:none } }
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+  <circle cx="1010" cy="146" r="230" fill="url(#glow)" class="pulse"/>
+  <path d="M0 262 C220 218 390 307 630 258 S1000 232 1200 270 V300 H0Z" fill="#0c5a67" opacity=".30"/>
+  <path d="M0 276 C240 242 390 318 650 275 S1005 248 1200 282" fill="none" stroke="url(#accent)" stroke-opacity=".6" stroke-width="2"/>
+  <g fill="none" stroke="#67e8f9" stroke-opacity=".34" stroke-width="2">
+    <path d="M920 98 1008 64 1094 111 1076 202 982 224 920 162Z"/>
+    <path d="m920 98 62 126m26-160 68 47m-68 44 86-44m-86 44 68 91m-68-91-62 16m156-16-18 91"/>
+  </g>
+  <g fill="#67e8f9">
+    <circle cx="920" cy="98" r="5"/><circle cx="1008" cy="64" r="5"/>
+    <circle cx="1094" cy="111" r="5"/><circle cx="1076" cy="202" r="5"/>
+    <circle cx="982" cy="224" r="5"/><circle cx="920" cy="162" r="5"/>
+    <circle cx="1008" cy="146" r="8" fill="#22d3ee"/>
+  </g>
+  <rect x="76" y="57" width="7" height="174" rx="3.5" fill="url(#accent)"/>
+  <text x="108" y="78" fill="#67e8f9" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3">COMPUTER SYSTEMS · DATA · INTELLIGENCE</text>
+  <text x="104" y="147" fill="#f1f5f9" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" letter-spacing="1">AMINE EL JBARY</text>
+  <text x="108" y="187" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" letter-spacing="1">BAC+5 COMPUTER SYSTEMS ENGINEER</text>
+  <text x="108" y="222" fill="#67e8f9" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="1.5">ARTIFICIAL INTELLIGENCE &amp; BIG DATA</text>
+  <rect x="108" y="246" width="180" height="3" rx="1.5" fill="url(#accent)"/>
+</svg>
