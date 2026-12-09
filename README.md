@@ -83,6 +83,16 @@ MySQL · Oracle
 
 ## Certifications
 
+<div align="center">
+  <img src="https://img.shields.io/badge/Cisco_Networking_Academy-CCNAv7-049FD9?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Networking Academy" />
+  <img src="https://img.shields.io/badge/Python-PCAP-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python PCAP" />
+  <img src="https://img.shields.io/badge/C%2B%2B-CPA-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++ CPA" />
+  <img src="https://img.shields.io/badge/JavaScript-JSE-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript Essentials" />
+  <img src="https://img.shields.io/badge/NDG-Linux_Essentials-FCC624?style=flat-square&logo=linux&logoColor=111827" alt="NDG Linux" />
+  <img src="https://img.shields.io/badge/Microsoft-Office_Specialist_Master-5E5E5E?style=flat-square&logo=microsoftoffice&logoColor=white" alt="Microsoft Office Specialist Master" />
+  <img src="https://img.shields.io/badge/.NET-Core_Microservices-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Core" />
+</div>
+
 - **Microsoft Office Specialist Master** — April 2022
 - **CCNAv7: Introduction to Networks** — May 2022
 - **CCNAv7: Switching, Routing, and Wireless Essentials** — June 2022
