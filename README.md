@@ -144,10 +144,6 @@ The cards below display live public-account activity and are provided by externa
   />
 </div>
 
-## Languages
-
-- **French** — studied in French I and II coursework; proficiency level not specified.
-- **English** — studied in English I and II coursework; proficiency level not specified.
 
 ## Contact & Social Links
 
