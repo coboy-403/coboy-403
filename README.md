@@ -1,12 +1,10 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:1E40AF,100:6D28D9&height=220&section=header&text=Computer%20Systems%20Engineering&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=ISGA%20Rabat%20%7C%20Second%20Year%20%7C%20Engineering%20Cycle%20in%20Progress&descAlignY=60&descSize=15" alt="Computer Systems Engineering student at ISGA Rabat, currently in the second year of the engineering cycle" width="100%" />
+
 # Amine El Jbary
 
-### Computer Systems Engineering Student
-
 **Software Development · Computer Networks · Systems Administration**
-
-**ISGA Rabat · Second Year · Engineering Cycle in Progress**
 
 [![GitHub](https://img.shields.io/badge/GitHub-coboy--403-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/coboy-403)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amine-el-jbary-4b1432282/)
