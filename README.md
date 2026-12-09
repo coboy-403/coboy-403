@@ -1,70 +1,116 @@
-<!-- Amine El Jbary · GitHub profile README -->
-
 <div align="center">
-  <img
-    src="./assets/profile-header.svg"
-    alt="Amine El Jbary — Bac+5 Computer Systems Engineer, Artificial Intelligence and Big Data"
-    width="100%"
-  />
+
+# Amine El Jbary
+
+### Computer Systems Engineering Student
+
+**Software Development · Computer Networks · Systems Administration**
+
+**ISGA Rabat · Second Year · Engineering Cycle in Progress**
+
+[![GitHub](https://img.shields.io/badge/GitHub-coboy--403-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/coboy-403)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amine-el-jbary-4b1432282/)
+
 </div>
 
-<div align="center">
-  <a href="https://github.com/coboy-403">
-    <img src="https://img.shields.io/badge/GitHub-coboy--403-123B4A?style=for-the-badge&logo=github&logoColor=E6F6FF" alt="GitHub profile: coboy-403" />
-  </a>
-  <a href="https://www.linkedin.com/in/amine-el-jbary-4b1432282/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
-  </a>
-</div>
+---
 
-<br />
+## About Me
 
-## About
+I am a second-year engineering-cycle student in **Computer Systems** at **ISGA Rabat**. My academic background includes digital infrastructure at ISTA NTIC and university studies at AIAC. I am building a foundation across software development, computer networks, operating systems, databases, and introductory artificial intelligence and data topics.
 
-I’m Amine El Jbary, a **Bac+5 Computer Systems Engineer** specializing in **Artificial Intelligence & Big Data**. My foundation includes a Diploma in Digital Infrastructure from ISTA NTIC in Béni Mellal, with skills in programming, databases, Linux systems, and enterprise networking.
+My public project work includes a car-rental management application and an optional AI-assisted vehicle photo comparison service.
 
-## AI & Big Data Focus
+## Education
 
-My specialization covers:
+- **2025–Present · Current** — **Engineering Cycle in Computer Systems**, ISGA, Rabat. Currently in the second year.
+- **2023–2024** — **University studies**, AIAC, Casablanca. No degree or specialization title is stated. Coursework included Python programming and electronics and electrical systems.
+- **September 2022–July 2023** — **Diploma in Digital Infrastructure**, ISTA NTIC, Béni Mellal.
+- **August 2017–June 2018** — **Baccalauréat Sciences Physiques** (Physical Sciences), Lycée Hassan II, Béni Mellal.
 
-- Machine learning and artificial intelligence
-- Data mining and Big Data analytics
-- Data warehousing and ETL tools
-- Image and speech processing
+### AIAC Coursework
 
-These are areas of academic focus, not claims of professional experience.
+Course materials from 2023–2024 cover Python programming and electronics and electrical engineering, including switched-mode and regulated power supplies, logic integrated circuits, semiconductors, diodes and rectification, transistors, electrical fundamentals, physics, and electrokinetics. These are academic subjects, not additional qualifications.
+
+<details>
+<summary>ISGA coursework by subject area (modules studied)</summary>
+
+- **Programming and software development:** Object-Oriented Programming, Java, C# and the .NET platform, introduction to web development, web development, Software Engineering I and II, supervised projects.
+- **Networks and systems:** Operating Systems, Introduction to Networks, TCP/IP internetworking, Networks and Operating Systems II, UNIX and Shell programming, Windows services administration, Linux services administration, interconnection hardware.
+- **Databases, data, and mathematics:** Relational databases, relational DBMS, Introduction to Big Data, statistics and data analysis, numerical analysis, mathematics for engineers.
+- **Artificial intelligence and digital technology:** Introduction to Artificial Intelligence, digital culture and computing, new digital uses, IT engineering workshop.
+- **Languages and transferable skills:** French I and II, English I and II, foreign languages, soft skills, art and culture, digital law.
+
+</details>
 
 ## Technical Skills
 
-**Programming**
+Skills below reflect academic study, technical training, and the technologies visible in my public project. They do not imply advanced expertise.
+
+### Programming and Web
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-2563EB?style=flat-square&logoColor=white)
 
-**Databases**
+**Used in the public project:** PHP, JavaScript, HTML, CSS, and Python.  
+**Also studied or covered by certification:** Java, C#, C++, SQL, and Python.
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+### Networks
 
-**Systems & Infrastructure**
+- Enterprise local-area network design and planning
+- Switch and router configuration
+- TCP/IP, Cisco networking, network diagnostics, and troubleshooting
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827)
-![Windows](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white)
+### Systems and Administration
 
-Virtualization: **VMware ESXi**, **Proxmox**, **Hyper-V**, **VirtualBox**  
-Networking: **TCP/IP**, routing and switching, enterprise LANs
+- Windows, Linux, and UNIX
+- Shell scripting
+- Windows and Linux service administration
 
-## Featured Work
+### Virtualization
 
-No public project repositories are available yet. I’ll feature projects here as I publish them.
+VMware ESXi · Proxmox · Hyper-V · VirtualBox
 
----
+### Databases
 
-## GitHub Overview
+MySQL · Oracle
+
+## Certifications
+
+- **Microsoft Office Specialist Master** — April 2022
+- **CCNAv7: Introduction to Networks** — May 2022
+- **CCNAv7: Switching, Routing, and Wireless Essentials** — June 2022
+- **CCNAv7: Bridging** — October 2022
+- **PCAP – Programming Essentials in Python** — October 2022
+- **CPA – Programming Essentials in C++** — December 2022
+- **JavaScript Essentials 1 (JSE)** — December 2022
+- **Get Connected** — December 2022
+- **NDG Linux Essentials** — December 2022
+- **NDG Linux Unhatched** — December 2022
+- **Creating .NET Core Microservices using Clean Architecture** — July 2023
+
+## Professional Experience
+
+- **Internship · ISTA NTIC** — Béni Mellal · July–August 2022
+- **Internship · TECHNOLOGIE PLUS NET SARL** — Béni Mellal · April 2023
+
+## Featured Projects
+
+### [Location Voitures](https://github.com/coboy-403/location_voitures)
+
+A car-rental management application with separate client and administrator areas. The project includes vehicle and reservation workflows, rental and payment records, and related fleet-management features. An optional Python Flask service compares vehicle handover and return photos using YOLO-based damage detection and SSIM image similarity.
+
+**Project technologies:** PHP, JavaScript, HTML, CSS, Python, Flask, MySQL, Ultralytics YOLO, OpenCV, and scikit-image.
+
+## GitHub Statistics
+
+The cards below display live public-account activity and are provided by external services.
 
 <div align="center">
   <img
@@ -74,19 +120,6 @@ No public project repositories are available yet. I’ll feature projects here a
   />
 </div>
 
-## Programming Languages
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/SQL-2563EB?style=flat-square&logoColor=white" alt="SQL" />
-</div>
-
-## Contribution Streak
-
 <div align="center">
   <img
     src="https://streak-stats.demolab.com?user=coboy-403&hide_border=true&background=080D18&ring=22D3EE&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=C8D5E2&dates=94A3B8&currStreakNum=E6F6FF&sideNums=E6F6FF"
@@ -95,18 +128,26 @@ No public project repositories are available yet. I’ll feature projects here a
   />
 </div>
 
-## Contribution Activity
-
 <div align="center">
   <img
     src="https://ghchart.rshah.org/22D3EE/coboy-403"
-    alt="Live GitHub contribution heatmap for coboy-403"
+    alt="GitHub contribution activity for coboy-403"
     width="100%"
   />
 </div>
 
+## Languages
+
+- **French** — studied in French I and II coursework; proficiency level not specified.
+- **English** — studied in English I and II coursework; proficiency level not specified.
+
+## Contact & Social Links
+
+- [GitHub](https://github.com/coboy-403)
+- [LinkedIn](https://www.linkedin.com/in/amine-el-jbary-4b1432282/)
+
 ---
 
 <div align="center">
-  <sub>Thanks for stopping by.</sub>
+  <sub>Thanks for visiting my profile.</sub>
 </div>
