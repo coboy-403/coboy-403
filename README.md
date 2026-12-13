@@ -97,6 +97,7 @@ MySQL · Oracle
   <img src="https://img.shields.io/badge/NDG-Linux_Essentials-FCC624?style=flat-square&logo=linux&logoColor=111827" alt="NDG Linux" />
   <img src="https://img.shields.io/badge/Microsoft-Office_Specialist_Master-5E5E5E?style=flat-square&logo=microsoftoffice&logoColor=white" alt="Microsoft Office Specialist Master" />
   <img src="https://img.shields.io/badge/.NET-Core_Microservices-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Core" />
+  <img src="https://img.shields.io/badge/IBM_SkillsBuild-AI_Fundamentals-052FAD?style=flat-square&logo=ibm&logoColor=white" alt="IBM SkillsBuild Artificial Intelligence Fundamentals" />
 </div>
 
 - **Microsoft Office Specialist Master** — April 2022
@@ -110,6 +111,7 @@ MySQL · Oracle
 - **NDG Linux Essentials** — December 2022
 - **NDG Linux Unhatched** — December 2022
 - **Creating .NET Core Microservices using Clean Architecture** — July 2023
+- **Artificial Intelligence Fundamentals** — IBM SkillsBuild · December 12, 2026
 
 ## Professional Experience
 
