@@ -43,7 +43,7 @@ Course materials from 2023–2024 cover Python programming and electronics and e
 
 ## Technical Skills
 
-Skills below reflect academic study, technical training, and the technologies visible in my public project. They do not imply advanced expertise.
+Skills below reflect academic study, technical training, Credly badge topics, and technologies visible in my public projects. They do not imply advanced expertise.
 
 ### Programming and Web
 
@@ -65,6 +65,8 @@ Skills below reflect academic study, technical training, and the technologies vi
 - [`eclipse-workspace`](https://github.com/coboy-403/eclipse-workspace) — Java and JSP; SQL queries appear in the DAO classes, while XML is used for Eclipse project configuration.
 - [`location_voitures`](https://github.com/coboy-403/location_voitures) — PHP, JavaScript, HTML, CSS, and Python.
 
+**Credly badge-linked programming topics:** JavaScript Essentials 2 covers arrays, object and property handling, prototypes, inheritance, getters and setters, Set/Map, and testing. Python Essentials 2 covers classes, object-oriented programming, exceptions, iterators and generators, modules, packages, and PIP.
+
 **Also studied or covered by certification:** C# and C++.
 
 ### Networks
@@ -72,6 +74,11 @@ Skills below reflect academic study, technical training, and the technologies vi
 - Enterprise local-area network design and planning
 - Switch and router configuration
 - TCP/IP, Cisco networking, network diagnostics, and troubleshooting
+- Credly badge topics include Ethernet, IPv4/IPv6 addressing and subnetting, IP services, routing and switching, DHCP, WLAN, wireless access, and SOHO networks.
+
+### Cybersecurity and Endpoint Security
+
+Credly badge topics include confidentiality, integrity, availability, encryption, network and application security, antimalware protection, endpoint protection, host-based intrusion prevention, vulnerability and attack mitigation, and WLAN/mobile threats.
 
 ### Systems and Administration
 
@@ -85,7 +92,17 @@ VMware ESXi · Proxmox · Hyper-V · VirtualBox
 
 ### Databases
 
-MySQL · Oracle
+MySQL · Oracle · Microsoft Access (database design, relationships, queries, and reports)
+
+### Productivity Tools
+
+Microsoft Excel (formulas, charts, PivotTables, data models, and macros) · PowerPoint (slides, media, animations, and transitions) · Word (styles, templates, formatting, and mail merges).
+
+### AI, Data, and IoT
+
+- **AI badge topics:** AI ethics, artificial neural networks, chatbots, deep learning, machine learning, natural language processing, and Watson Studio. Computer vision is already represented by the vehicle-photo project.
+- **Data Science badge:** data collection and validation. Data analysis is already covered in my coursework.
+- **IoT badge:** Internet of Things and digital transformation.
 
 ## Certifications
 
@@ -95,14 +112,35 @@ MySQL · Oracle
   <img src="https://img.shields.io/badge/C%2B%2B-CPA-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++ CPA" />
   <img src="https://img.shields.io/badge/JavaScript-JSE-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript Essentials" />
   <img src="https://img.shields.io/badge/NDG-Linux_Essentials-FCC624?style=flat-square&logo=linux&logoColor=111827" alt="NDG Linux" />
-  <img src="https://img.shields.io/badge/Microsoft-Office_Specialist_Master-5E5E5E?style=flat-square&logo=microsoftoffice&logoColor=white" alt="Microsoft Office Specialist Master" />
+  <img src="https://img.shields.io/badge/Microsoft-Office_Specialist_2016_Master-5E5E5E?style=flat-square&logo=microsoftoffice&logoColor=white" alt="Microsoft Office Specialist: 2016 Master" />
   <img src="https://img.shields.io/badge/.NET-Core_Microservices-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Core" />
   <img src="https://img.shields.io/badge/IBM_SkillsBuild-AI_Fundamentals-052FAD?style=flat-square&logo=ibm&logoColor=white" alt="IBM SkillsBuild Artificial Intelligence Fundamentals" />
 </div>
 
-- **Microsoft Office Specialist Master** — April 2022
-- **CCNAv7: Introduction to Networks** — May 2022
-- **CCNAv7: Switching, Routing, and Wireless Essentials** — June 2022
+### Credly-Verified Badges
+
+- **Microsoft Office Specialist: Word (Office 2016)** — Microsoft · March 16, 2022
+- **Microsoft Office Specialist: Word Expert (Office 2016)** — Microsoft · April 20, 2022
+- **Microsoft Office Specialist: Excel (Office 2016)** — Microsoft · May 25, 2022
+- **CCNA: Introduction to Networks** — Cisco · May 30, 2022
+- **Microsoft Office Specialist: PowerPoint (Office 2016)** — Microsoft · June 9, 2022
+- **CCNA: Switching, Routing, and Wireless Essentials** — Cisco · June 21, 2022
+- **Cybersecurity Essentials** — Cisco · December 24, 2022
+- **Networking Basics** — Cisco · December 24, 2022
+- **Python Essentials 1** — Cisco · December 24, 2022
+- **Python Essentials 2** — Cisco · December 24, 2022
+- **Endpoint Security** — Cisco · December 25, 2022
+- **Introduction to IoT** — Cisco · December 25, 2022
+- **Networking Essentials** — Cisco · December 25, 2022
+- **Microsoft Office Specialist: Excel Expert (Office 2016)** — Microsoft · January 21, 2023
+- **Microsoft Office Specialist: Access (Office 2016)** — Microsoft · March 21, 2023
+- **Microsoft Office Specialist: 2016 Master** — Microsoft · March 21, 2023
+- **Introduction to Data Science** — Cisco · August 27, 2024
+- **JavaScript Essentials 2** — Cisco · September 14, 2025
+- **Artificial Intelligence Fundamentals** — IBM SkillsBuild · December 12, 2026
+
+### Other Certifications
+
 - **CCNAv7: Bridging** — October 2022
 - **PCAP – Programming Essentials in Python** — October 2022
 - **CPA – Programming Essentials in C++** — December 2022
@@ -111,7 +149,6 @@ MySQL · Oracle
 - **NDG Linux Essentials** — December 2022
 - **NDG Linux Unhatched** — December 2022
 - **Creating .NET Core Microservices using Clean Architecture** — July 2023
-- **Artificial Intelligence Fundamentals** — IBM SkillsBuild · December 12, 2026
 
 ## Professional Experience
 
