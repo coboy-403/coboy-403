@@ -55,9 +55,17 @@ Skills below reflect academic study, technical training, and the technologies vi
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-2563EB?style=flat-square&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JSP](https://img.shields.io/badge/JSP-JavaServer%20Pages-007396?style=flat-square)
+![XML](https://img.shields.io/badge/XML-Eclipse%20configuration-6B7280?style=flat-square)
 
-**Used in the public project:** PHP, JavaScript, HTML, CSS, and Python.  
-**Also studied or covered by certification:** Java, C#, C++, SQL, and Python.
+**Verified in public repositories:**
+- [`isgasoir26`](https://github.com/coboy-403/isgasoir26) — TypeScript, HTML, and CSS.
+- [`eclipse-workspace`](https://github.com/coboy-403/eclipse-workspace) — Java and JSP; SQL queries appear in the DAO classes, while XML is used for Eclipse project configuration.
+- [`location_voitures`](https://github.com/coboy-403/location_voitures) — PHP, JavaScript, HTML, CSS, and Python.
+
+**Also studied or covered by certification:** C# and C++.
 
 ### Networks
 
