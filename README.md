@@ -138,6 +138,8 @@ Microsoft Excel (formulas, charts, PivotTables, data models, and macros) · Powe
 - **Introduction to Data Science** — Cisco · August 27, 2024
 - **JavaScript Essentials 2** — Cisco · September 14, 2025
 - **Artificial Intelligence Fundamentals** — IBM SkillsBuild · December 12, 2026
+- **Getting Started with Generative AI** — IBM SkillsBuild · December 13, 2026
+- **Data Analytics Essentials** — Cisco · December 14, 2026
 
 ### Other Certifications
 
