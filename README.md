@@ -78,7 +78,7 @@ Skills below reflect academic study, technical training, Credly badge topics, an
 
 ### Cybersecurity and Endpoint Security
 
-Credly badge topics include confidentiality, integrity, availability, encryption, network and application security, antimalware protection, endpoint protection, host-based intrusion prevention, vulnerability and attack mitigation, and WLAN/mobile threats.
+Credly badge topics include confidentiality, integrity, availability, encryption, network and application security, antimalware protection, endpoint protection, host-based intrusion prevention, vulnerability and attack mitigation, and WLAN/mobile threats. The IBM SkillsBuild Cybersecurity Fundamentals badge also covers foundational cyber threat analysis and intelligence, cybersecurity risk management, incident response, social engineering, and threat detection.
 
 ### Systems and Administration
 
@@ -140,6 +140,7 @@ Microsoft Excel (formulas, charts, PivotTables, data models, and macros) · Powe
 - **Artificial Intelligence Fundamentals** — IBM SkillsBuild · December 12, 2026
 - **Getting Started with Generative AI** — IBM SkillsBuild · December 13, 2026
 - **Data Analytics Essentials** — Cisco · December 14, 2026
+- **Cybersecurity Fundamentals** — IBM SkillsBuild · December 14, 2026
 
 ### Other Certifications
 
