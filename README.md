@@ -106,52 +106,42 @@ Microsoft Excel (formulas, charts, PivotTables, data models, and macros) · Powe
 
 ## Certifications
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Cisco_Networking_Academy-CCNAv7-049FD9?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Networking Academy" />
-  <img src="https://img.shields.io/badge/Python-PCAP-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python PCAP" />
-  <img src="https://img.shields.io/badge/C%2B%2B-CPA-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++ CPA" />
-  <img src="https://img.shields.io/badge/JavaScript-JSE-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript Essentials" />
-  <img src="https://img.shields.io/badge/NDG-Linux_Essentials-FCC624?style=flat-square&logo=linux&logoColor=111827" alt="NDG Linux" />
-  <img src="https://img.shields.io/badge/Microsoft-Office_Specialist_2016_Master-5E5E5E?style=flat-square&logo=microsoftoffice&logoColor=white" alt="Microsoft Office Specialist: 2016 Master" />
-  <img src="https://img.shields.io/badge/.NET-Core_Microservices-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Core" />
-  <img src="https://img.shields.io/badge/IBM_SkillsBuild-AI_Fundamentals-052FAD?style=flat-square&logo=ibm&logoColor=white" alt="IBM SkillsBuild Artificial Intelligence Fundamentals" />
-</div>
 
 ### Credly-Verified Badges
 
-- **Microsoft Office Specialist: Word (Office 2016)** — Microsoft · March 16, 2022
-- **Microsoft Office Specialist: Word Expert (Office 2016)** — Microsoft · April 20, 2022
-- **Microsoft Office Specialist: Excel (Office 2016)** — Microsoft · May 25, 2022
-- **CCNA: Introduction to Networks** — Cisco · May 30, 2022
-- **Microsoft Office Specialist: PowerPoint (Office 2016)** — Microsoft · June 9, 2022
-- **CCNA: Switching, Routing, and Wireless Essentials** — Cisco · June 21, 2022
-- **Cybersecurity Essentials** — Cisco · December 24, 2022
-- **Networking Basics** — Cisco · December 24, 2022
-- **Python Essentials 1** — Cisco · December 24, 2022
-- **Python Essentials 2** — Cisco · December 24, 2022
-- **Endpoint Security** — Cisco · December 25, 2022
-- **Introduction to IoT** — Cisco · December 25, 2022
-- **Networking Essentials** — Cisco · December 25, 2022
-- **Microsoft Office Specialist: Excel Expert (Office 2016)** — Microsoft · January 21, 2023
-- **Microsoft Office Specialist: Access (Office 2016)** — Microsoft · March 21, 2023
-- **Microsoft Office Specialist: 2016 Master** — Microsoft · March 21, 2023
-- **Introduction to Data Science** — Cisco · August 27, 2024
-- **JavaScript Essentials 2** — Cisco · September 14, 2025
-- **Artificial Intelligence Fundamentals** — IBM SkillsBuild · December 12, 2026
-- **Getting Started with Generative AI** — IBM SkillsBuild · December 13, 2026
-- **Data Analytics Essentials** — Cisco · December 14, 2026
-- **Cybersecurity Fundamentals** — IBM SkillsBuild · December 14, 2026
+- [**Microsoft Office Specialist: Word (Office 2016)**](https://www.credly.com/badges/3817f8c5-7eb6-49f7-a9c4-9a8d4241bdf3) — Microsoft · March 16, 2022 · Credential ID: `3817f8c5-7eb6-49f7-a9c4-9a8d4241bdf3`
+- [**Microsoft Office Specialist: Word Expert (Office 2016)**](https://www.credly.com/badges/35d23272-28be-4783-bce3-6384afdc41c9) — Microsoft · April 20, 2022 · Credential ID: `35d23272-28be-4783-bce3-6384afdc41c9`
+- [**Microsoft Office Specialist: Excel (Office 2016)**](https://www.credly.com/badges/c02a0f60-a269-4ca1-a055-4f85224590a5) — Microsoft · May 25, 2022 · Credential ID: `c02a0f60-a269-4ca1-a055-4f85224590a5`
+- [**CCNA: Introduction to Networks**](https://www.credly.com/badges/2314e60d-09f9-46be-acfd-f7f97a279898) — Cisco · May 30, 2022 · Credential ID: `2314e60d-09f9-46be-acfd-f7f97a279898`
+- [**Microsoft Office Specialist: PowerPoint (Office 2016)**](https://www.credly.com/badges/4373a91c-fa35-405b-8c41-e7d4110e8302) — Microsoft · June 9, 2022 · Credential ID: `4373a91c-fa35-405b-8c41-e7d4110e8302`
+- [**CCNA: Switching, Routing, and Wireless Essentials**](https://www.credly.com/badges/2b554545-9e57-4a21-95d6-3fb295c39c52) — Cisco · June 21, 2022 · Credential ID: `2b554545-9e57-4a21-95d6-3fb295c39c52`
+- [**Cybersecurity Essentials**](https://www.credly.com/badges/5ec1d0eb-4342-4461-827a-6ca4ab6d9ab7) — Cisco · December 24, 2022 · Credential ID: `5ec1d0eb-4342-4461-827a-6ca4ab6d9ab7`
+- [**Networking Basics**](https://www.credly.com/badges/85c1f850-db45-42d0-8737-49d0178bc334) — Cisco · December 24, 2022 · Credential ID: `85c1f850-db45-42d0-8737-49d0178bc334`
+- [**Python Essentials 1**](https://www.credly.com/badges/7cf53a90-23a6-4c4a-ada2-755ba6bb8131) — Cisco · December 24, 2022 · Credential ID: `7cf53a90-23a6-4c4a-ada2-755ba6bb8131`
+- [**Python Essentials 2**](https://www.credly.com/badges/48ce9946-fd08-4d77-a4c4-81c4aca3d23c) — Cisco · December 24, 2022 · Credential ID: `48ce9946-fd08-4d77-a4c4-81c4aca3d23c`
+- [**Endpoint Security**](https://www.credly.com/badges/874a1ef1-922f-418f-8ecb-e64e0650c87e) — Cisco · December 25, 2022 · Credential ID: `874a1ef1-922f-418f-8ecb-e64e0650c87e`
+- [**Introduction to IoT**](https://www.credly.com/badges/58e8fa38-c79c-4fc8-b854-6c34a00e4d55) — Cisco · December 25, 2022 · Credential ID: `58e8fa38-c79c-4fc8-b854-6c34a00e4d55`
+- [**Networking Essentials**](https://www.credly.com/badges/02a81ed1-919e-4f0f-93bb-e52aec9afac7) — Cisco · December 25, 2022 · Credential ID: `02a81ed1-919e-4f0f-93bb-e52aec9afac7`
+- [**Microsoft Office Specialist: Excel Expert (Office 2016)**](https://www.credly.com/badges/6081debf-7bed-4719-b34f-c58b62f626d8) — Microsoft · January 21, 2023 · Credential ID: `6081debf-7bed-4719-b34f-c58b62f626d8`
+- [**Microsoft Office Specialist: Access (Office 2016)**](https://www.credly.com/badges/f3b3d36b-4760-47b1-903a-8028f6363973) — Microsoft · March 21, 2023 · Credential ID: `f3b3d36b-4760-47b1-903a-8028f6363973`
+- [**Microsoft Office Specialist: 2016 Master**](https://www.credly.com/badges/5461ce55-859b-4342-b8a8-d522c9e1b490) — Microsoft · March 21, 2023 · Credential ID: `5461ce55-859b-4342-b8a8-d522c9e1b490`
+- [**Introduction to Data Science**](https://www.credly.com/badges/9f1ad5c3-880a-4aba-8cfb-70e111d06f28) — Cisco · August 27, 2024 · Credential ID: `9f1ad5c3-880a-4aba-8cfb-70e111d06f28`
+- [**JavaScript Essentials 2**](https://www.credly.com/badges/44bf78c9-7b9c-4026-9de7-0641c8053758) — Cisco · September 14, 2025 · Credential ID: `44bf78c9-7b9c-4026-9de7-0641c8053758`
+- [**Artificial Intelligence Fundamentals**](https://www.credly.com/badges/5b42d2bf-40e9-4695-b71d-5fc84d51de1b) — IBM SkillsBuild · December 12, 2026 · Credential ID: `5b42d2bf-40e9-4695-b71d-5fc84d51de1b`
+- [**Getting Started with Generative AI**](https://www.credly.com/badges/349a4894-2750-4dc2-9785-647e38c1b46b) — IBM SkillsBuild · December 13, 2026 · Credential ID: `349a4894-2750-4dc2-9785-647e38c1b46b`
+- [**Data Analytics Essentials**](https://www.credly.com/badges/08597f51-c618-4163-abf6-17a1140765f4) — Cisco · December 14, 2026 · Credential ID: `08597f51-c618-4163-abf6-17a1140765f4`
+- [**Cybersecurity Fundamentals**](https://www.credly.com/badges/ae35c167-7995-44ae-ab4c-6db2051ec06c) — IBM SkillsBuild · December 14, 2026 · Credential ID: `ae35c167-7995-44ae-ab4c-6db2051ec06c`
 
 ### Other Certifications
 
-- **CCNAv7: Bridging** — October 2022
-- **PCAP – Programming Essentials in Python** — October 2022
-- **CPA – Programming Essentials in C++** — December 2022
-- **JavaScript Essentials 1 (JSE)** — December 2022
-- **Get Connected** — December 2022
-- **NDG Linux Essentials** — December 2022
-- **NDG Linux Unhatched** — December 2022
-- **Creating .NET Core Microservices using Clean Architecture** — July 2023
+- **CCNAv7: Bridging** — October 2022 · Issuer not confirmed from an individual credential record · Verification link unavailable · Credential ID not publicly available
+- **PCAP – Programming Essentials in Python** — October 2022 · Issuer not confirmed from an individual credential record · Verification link unavailable · Credential ID not publicly available
+- **CPA – Programming Essentials in C++** — December 2022 · Issuer not confirmed from an individual credential record · Verification link unavailable · Credential ID not publicly available
+- **JavaScript Essentials 1 (JSE)** — December 2022 · Issuer not confirmed from an individual credential record · Verification link unavailable · Credential ID not publicly available
+- **Get Connected** — December 2022 · Issuer not confirmed from an individual credential record · Verification link unavailable · Credential ID not publicly available
+- **NDG Linux Essentials** — December 2022 · Issuer not confirmed from an individual credential record · Verification link unavailable · Credential ID not publicly available
+- **NDG Linux Unhatched** — December 2022 · Issuer not confirmed from an individual credential record · Verification link unavailable · Credential ID not publicly available
+- **Creating .NET Core Microservices using Clean Architecture** — July 2023 · Issuer not confirmed from an individual credential record · Verification link unavailable · Credential ID not publicly available
 
 ## Professional Experience
 
