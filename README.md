@@ -23,7 +23,7 @@ My public project work includes a car-rental management application and an optio
 
 - **2025–Present · Current** — **Engineering Cycle in Computer Systems**, ISGA, Rabat. Currently in the second year.
 - **2023–2024** — **University studies**, AIAC (Académie Internationale Mohammed VI de l'Aviation Civile), Casablanca. No degree or specialization title is stated. Coursework included Python programming and electronics and electrical systems.
-- **September 2022–July 2023** — **Diploma in Digital Infrastructure**, ISTA NTIC, Béni Mellal.
+- **September 2021–July 2023** — **Diploma in Digital Infrastructure**, ISTA NTIC, Béni Mellal.
 - **August 2017–June 2018** — **Baccalauréat Sciences Physiques** (Physical Sciences), Lycée Hassan II, Béni Mellal.
 
 ### AIAC Coursework
