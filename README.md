@@ -189,7 +189,6 @@ The cards below display live public-account activity and are provided by externa
 
 - [GitHub](https://github.com/coboy-403)
 - [LinkedIn](https://www.linkedin.com/in/amine-el-jbary-4b1432282/)
-
 ---
 
 <div align="center">
